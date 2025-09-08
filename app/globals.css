@@ -1,0 +1,21 @@
+/* Tailwind v4 layering imports */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* Hide arrows from number inputs */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type=number] {
+  appearance: textfield; /* Standard */
+  -moz-appearance: textfield; /* For Firefox */
+}
+
+/* Force override for bg-dark-bg token if config-based color not updating */
+@layer utilities {
+  .bg-dark-bg { background-color: #1E3A8A !important; }
+}

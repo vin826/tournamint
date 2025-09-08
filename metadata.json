@@ -1,0 +1,5 @@
+{
+  "name": "TournaMint",
+  "description": "An esports tournament platform where users can join tournaments and administrators can manage them, featuring AI-powered name suggestions.",
+  "requestFramePermissions": []
+}
